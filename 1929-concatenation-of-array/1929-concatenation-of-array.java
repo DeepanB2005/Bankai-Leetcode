@@ -1,16 +1,9 @@
 class Solution {
     public int[] getConcatenation(int[] nums) {
-        int a[]= new int[nums.length*2];
-        for(int i=0;i<a.length;i++)
+        int a[]=new int[nums.length*2];
+        for(int i=0;i<nums.length;i++)
         {
-            if(i>=nums.length)
-            {
-                a[i]=nums[i-nums.length];
-            }
-            else
-            {
-                a[i]=nums[i];
-            }
+            a[i]=a[i+nums.length]=nums[i];
         }
         return a;
     }
